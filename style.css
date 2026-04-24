@@ -1,0 +1,90 @@
+@font-face {
+    font-family: 'olive';
+    src: url('Simply\ Olive\ DEMO.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+    font-family: 'olive';
+}
+
+body {
+    background-color: #D395D4;
+    color: #631964;
+}
+
+body.lose{
+    background-color: rgb(155, 21, 21);
+    color: #490505;
+}
+
+.imgs div {
+  display: none;
+  text-align: center;
+  margin-left: 200px;
+}
+
+.imgs img {
+  width: 400px;
+  height: 450px;
+}
+
+.imgs p {
+  font-size: 30px;
+  margin-top: 10px;
+}
+
+.shake {
+  animation: shake 0.2s;
+}
+
+@keyframes shake {
+  0% { transform: translate(0); }
+  25% { transform: translate(-5px, 5px); }
+  50% { transform: translate(5px, -5px); }
+  75% { transform: translate(-5px, -5px); }
+  100% { transform: translate(0); }
+}
+
+.main {
+    margin-top: 60px;
+    text-align: center;
+    font-size: 25px;
+    margin-right: 600px;
+}
+
+.main img {
+    height: 140px;
+    width: 140px;
+}
+
+.main button {
+    border: solid 4px #a958aa;
+    border-radius: 15px;
+    background: transparent;
+}
+
+.main button:hover {
+    box-shadow: 0 0 22px #a32ca5;
+}
+
+body.lose .main button {
+    border: solid 4px rgb(109, 9, 9);
+}
+
+body.lose .main button:hover {
+    box-shadow: 0 0 22px rgb(80, 1, 1);
+}
+
+#add {
+    width: 600px;
+    float: left;
+    margin-top: 230px;
+}
+
+#add2 {
+    float: right;
+    width: 200px;
+    height: 800px;
+}

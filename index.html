@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Kinito Pet</title>
+</head>
+
+<body>
+
+    <section class="imgs">
+
+        <img src="img/add2.png" id="add2">
+
+        <div id="waitBox">
+            <img src="img/waiting.png">
+            <p>start.</p>
+        </div>
+
+        <div id="tieBox">
+            <img src="img/waiting.png">
+            <p>tie.</p>
+        </div>
+
+        <div id="thinkBox">
+            <img src="img/thinking.png">
+            <p>thinking...</p>
+        </div>
+
+        <div id="lostBox">
+            <img src="img/lost.png">
+            <p>you lost.</p>
+        </div>
+
+        <div id="wonBox">
+            <img src="img/won.png">
+            <p>You won!!</p>
+        </div>
+    </section>
+
+    <section class="main">
+
+        <img src="img/add.png" id="add">
+
+        <p>Choose your shape</p>
+
+        <button onclick="gra('rock')">
+            <img src="img/rock.png">
+        </button>
+        <button onclick="gra('paper')">
+            <img src="img/paper.png">
+        </button>
+        <button onclick="gra('scissors')">
+            <img src="img/scissors.png">
+        </button>
+    </section>
+
+</body>
+
+</html>
